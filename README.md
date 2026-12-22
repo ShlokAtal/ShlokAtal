@@ -133,14 +133,6 @@ Also ColdFusion (CFML), with BoxLang.
 
 ---
 
-### 📈 Contribution Activity
-
-<p align="center">
-  <img alt="Contribution activity graph" src="https://raw.githubusercontent.com/ShlokAtal/ShlokAtal/output/activity/github-readme-activity-graph.svg" />
-</p>
-
----
-
 ### 📫 Connect With Me
 
 <p align="center">
